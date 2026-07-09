@@ -1,0 +1,126 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ESP-IDF: build all",
+      "type": "shell",
+      "command": "./idf-linux.sh build all",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: build gateway",
+      "type": "shell",
+      "command": "./idf-linux.sh build ESP32S3_GATEWAY",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: build router",
+      "type": "shell",
+      "command": "./idf-linux.sh build ESP32_ROUTER",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: build leaf",
+      "type": "shell",
+      "command": "./idf-linux.sh build ESP32_LEAF",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: flash gateway (/dev/ttyACM0)",
+      "type": "shell",
+      "command": "./idf-linux.sh flash ESP32S3_GATEWAY",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: flash router (/dev/ttyUSB1)",
+      "type": "shell",
+      "command": "./idf-linux.sh flash ESP32_ROUTER",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: flash leaf (/dev/ttyUSB0)",
+      "type": "shell",
+      "command": "./idf-linux.sh flash ESP32_LEAF",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: monitor gateway (/dev/ttyACM0)",
+      "type": "shell",
+      "command": "./idf-linux.sh monitor ESP32S3_GATEWAY",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: monitor router (/dev/ttyUSB1)",
+      "type": "shell",
+      "command": "./idf-linux.sh monitor ESP32_ROUTER",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: monitor leaf (/dev/ttyUSB0)",
+      "type": "shell",
+      "command": "./idf-linux.sh monitor ESP32_LEAF",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: menuconfig gateway",
+      "type": "shell",
+      "command": "./idf-linux.sh menuconfig ESP32S3_GATEWAY",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: menuconfig router",
+      "type": "shell",
+      "command": "./idf-linux.sh menuconfig ESP32_ROUTER",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "ESP-IDF: menuconfig leaf",
+      "type": "shell",
+      "command": "./idf-linux.sh menuconfig ESP32_LEAF",
+      "options": {
+        "cwd": "/home/alesky/IDF_proyects/MESH_PROYEC"
+      },
+      "problemMatcher": []
+    }
+  ]
+}

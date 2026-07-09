@@ -1,0 +1,26 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.extensionActivationMode": "always",
+  "idf.espIdfPath": "/home/alesky/.espressif/v5.4.4/esp-idf",
+  "idf.currentSetup": "/home/alesky/.espressif/v5.4.4/esp-idf",
+  "idf.toolsPath": "/home/alesky/.espressif",
+  "idf.pythonInstallPath": "/home/alesky/.espressif/python_env/idf5.4_py3.10_env/bin/python",
+  "idf.pythonBinPath": "/home/alesky/.espressif/python_env/idf5.4_py3.10_env/bin/python",
+  "idf.buildPath": "${workspaceFolder}/build",
+  "idf.gitPath": "/usr/bin/git",
+  "idf.port": "/dev/ttyUSB0",
+  "idf.portLinux": "/dev/ttyUSB1",
+  "idf.openOcdConfigs": [
+    "board/esp32-wrover-kit-3.3v.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32"
+  },
+  "clangd.path": "/home/alesky/.espressif/tools/esp-clang/esp-18.1.2_20240912/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/home/alesky/IDF_proyects/MESH_PROYEC/ESP32_ROUTER/build"
+  ],
+  "idf.flashType": "UART"
+}

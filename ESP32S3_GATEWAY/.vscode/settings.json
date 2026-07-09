@@ -1,0 +1,26 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.extensionActivationMode": "always",
+  "idf.espIdfPath": "/home/alesky/.espressif/v5.4.4/esp-idf",
+  "idf.currentSetup": "/home/alesky/.espressif/v5.4.4/esp-idf",
+  "idf.toolsPath": "/home/alesky/.espressif",
+  "idf.pythonInstallPath": "/home/alesky/.espressif/python_env/idf5.4_py3.10_env/bin/python",
+  "idf.pythonBinPath": "/home/alesky/.espressif/python_env/idf5.4_py3.10_env/bin/python",
+  "idf.buildPath": "${workspaceFolder}/build",
+  "idf.gitPath": "/usr/bin/git",
+  "idf.port": "/dev/ttyACM0",
+  "idf.portLinux": "/dev/ttyACM0",
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "clangd.path": "/home/alesky/.espressif/tools/esp-clang/esp-18.1.2_20240912/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/home/alesky/IDF_proyects/MESH_PROYEC/ESP32S3_GATEWAY/build"
+  ],
+  "idf.flashType": "UART"
+}
